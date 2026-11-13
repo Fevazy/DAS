@@ -25,9 +25,8 @@ struct sdsh_world_t {
 };
 
 struct sdsh_component_t {
-    sdsh_component_id_t id;
-    uint64_t            size;
-    uint64_t            align;
+    uint64_t size;
+    uint64_t align;
 };
 
 struct sdsh_archetype_t {
